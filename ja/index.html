@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eのカレンダー サポート</title><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root{--bg:#fbfaf6;--card:#fff;--ink:#111;--muted:#66645e;--line:#e6e2d8;--pen:#ffe11f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0c0d;--card:#1a1a1c;--ink:#f2f2f2;--muted:#a09d96;--line:#2c2c2e;--pen:#7a6800;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",Roboto,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:740px;margin:0 auto;padding:20px max(18px,env(safe-area-inset-right)) 64px max(18px,env(safe-area-inset-left))}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:32px}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-weight:700}
+.brand img{width:32px;height:32px;border-radius:8px}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-right:14px;display:inline-block;padding:6px 0}
+nav a[aria-current]{color:var(--ink);font-weight:700}
+h1{font-size:27px;line-height:1.4;margin:0 0 8px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(transparent 58%,var(--pen) 58%);padding:0 3px}
+:lang(ja) body,:lang(ja){font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;word-break:normal;line-break:strict}
+:lang(zh-Hant){font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;word-break:normal}
+h2{font-size:18px;margin:40px 0 10px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:16px;margin:24px 0 6px}
+.meta{color:var(--muted)}
+a{color:inherit;text-decoration-color:var(--pen);text-decoration-thickness:3px;text-underline-offset:3px}
+.tbl{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;min-width:124px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{white-space:nowrap}
+ul,ol{padding-left:1.4em}
+li{margin:4px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 2px}
+.langs a{margin-right:12px;display:inline-block;padding:6px 0}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.hero{display:flex;gap:18px;align-items:center;margin-bottom:20px}
+.hero img{width:88px;height:88px;border-radius:20px;flex:none}
+.hero h1,.hero p{margin:0}
+@media print{details.toc,nav{display:none}.tbl{overflow:visible}}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="../ja/"><img src="../icon.png" alt="">Eのカレンダー</a><nav><a href="../ja/" aria-current=page>サポート</a><a href="../ja/privacy/">プライバシーポリシー</a><a href="../ja/terms/">利用規約</a></nav></header>
+<main>
+<div class="hero"><img src="../icon.png" alt="アプリのアイコン"><div><h1><span>Eのカレンダー</span></h1><p class="meta">iPhone、iOS 26以降、無料</p></div></div>
+<p>Appleのカレンダーの予定と、家の外にいた時間を、ひとつのカレンダーで見るアプリです。記録は iPhone の中にあります。</p>
+<h2>よくある質問</h2>
+<details><summary>予定が表示されません</summary><p>iPhone の設定 › アプリ › Eのカレンダーで、カレンダーを「フルアクセス」にしてください。それでも出ないときは、アプリの設定 › 表示するカレンダーで、そのカレンダーがオンになっているか確かめてください。</p></details><details><summary>外にいた時間が記録されません</summary><p>家を決めたか、iPhone の設定で位置情報が「常に」になり「正確な位置情報」がオンになっているかを確かめてください。アプリを上にスワイプして閉じると、記録が止まることがあります。もう一度開いておくと続きます。</p></details><details><summary>時刻が実際と違います</summary><p>家を出た時刻と帰った時刻は iPhone からの知らせのとおりに書くので、遅れたり抜けたりすることがあります。日付を押して1日を開き、「外出を入力」や行った場所を押すと直せます。</p></details><details><summary>天気が別の都市になっています</summary><p>1日の画面で、天気の横の都市名を押すと、その日の都市を選べます。</p></details><details><summary>記録を削除したい</summary><p>アプリの設定 › 自分の記録で、座標だけ、行った場所だけ、またはすべての記録を削除できます。ひとつだけなら、1日を開いてその行を押してください。削除した記録は元に戻せません。Appleのカレンダーの予定はそのまま残ります。</p></details><details><summary>利用統計をオフにしたい</summary><p>アプリの設定 › 利用統計で「利用統計を送る」をオフにすると、すぐに止まります。</p></details><details><summary>新しい iPhone に移せますか</summary><p>iPhone のバックアップで移すと、過去の記録が引き継がれます。家の位置はバックアップに入らないので、新しい iPhone で決め直してください。</p></details>
+<h2>お問い合わせ</h2>
+<p><a href="mailto:wehahee@gmail.com">wehahee@gmail.com</a> までお送りください。アプリのバージョンと iOS のバージョンを書いていただくと、早く調べられます。家の住所やヘルスケアの情報は書かなくてかまいません。</p>
+
+</main>
+<footer>お問い合わせ · <a href="mailto:wehahee@gmail.com">wehahee@gmail.com</a><div class="langs"><a href="../" lang="ko" hreflang="ko">한국어</a><a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../en/" lang="en" hreflang="en">English</a></div></footer>
+</div></body></html>

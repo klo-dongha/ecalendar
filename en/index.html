@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>E’s Calendar Support</title><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root{--bg:#fbfaf6;--card:#fff;--ink:#111;--muted:#66645e;--line:#e6e2d8;--pen:#ffe11f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0c0d;--card:#1a1a1c;--ink:#f2f2f2;--muted:#a09d96;--line:#2c2c2e;--pen:#7a6800;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",Roboto,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:740px;margin:0 auto;padding:20px max(18px,env(safe-area-inset-right)) 64px max(18px,env(safe-area-inset-left))}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:32px}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-weight:700}
+.brand img{width:32px;height:32px;border-radius:8px}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-right:14px;display:inline-block;padding:6px 0}
+nav a[aria-current]{color:var(--ink);font-weight:700}
+h1{font-size:27px;line-height:1.4;margin:0 0 8px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(transparent 58%,var(--pen) 58%);padding:0 3px}
+:lang(ja) body,:lang(ja){font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;word-break:normal;line-break:strict}
+:lang(zh-Hant){font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;word-break:normal}
+h2{font-size:18px;margin:40px 0 10px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:16px;margin:24px 0 6px}
+.meta{color:var(--muted)}
+a{color:inherit;text-decoration-color:var(--pen);text-decoration-thickness:3px;text-underline-offset:3px}
+.tbl{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;min-width:124px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{white-space:nowrap}
+ul,ol{padding-left:1.4em}
+li{margin:4px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 2px}
+.langs a{margin-right:12px;display:inline-block;padding:6px 0}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.hero{display:flex;gap:18px;align-items:center;margin-bottom:20px}
+.hero img{width:88px;height:88px;border-radius:20px;flex:none}
+.hero h1,.hero p{margin:0}
+@media print{details.toc,nav{display:none}.tbl{overflow:visible}}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="../en/"><img src="../icon.png" alt="">E’s Calendar</a><nav><a href="../en/" aria-current=page>Support</a><a href="../en/privacy/">Privacy</a><a href="../en/terms/">Terms</a><a href="../en/health-data/">Consumer Health Data</a></nav></header>
+<main>
+<div class="hero"><img src="../icon.png" alt="App icon"><div><h1><span>E’s Calendar</span></h1><p class="meta">iPhone, iOS 26 or later, free</p></div></div>
+<p>See your Apple Calendar events and the time you spent out, on one calendar. Your records stay on your iPhone.</p>
+<h2>Common questions</h2>
+<details><summary>I don’t see my events</summary><p>In iPhone Settings › Apps › E’s Calendar, set Calendars to Full Access. If they still don’t appear, check that the calendar is on in the app’s Settings › Calendars to show.</p></details><details><summary>My time out isn’t recorded</summary><p>Check that you set your home, and that Location is set to Always with Precise Location on in iPhone Settings. Swiping the app closed can stop recording. Open it once and it continues.</p></details><details><summary>The times are off</summary><p>The app writes down when you left and came home as iPhone reports it, so times can be late or missing. Tap a date to open the day, then tap Add an outing or a place to correct it.</p></details><details><summary>The weather is for another city</summary><p>On a day’s page, tap the city name next to the weather to pick the city for that day.</p></details><details><summary>I want to delete my records</summary><p>In the app’s Settings › Your records, you can delete only coordinates, only places, or everything. To delete one item, open the day and tap that line. Deleted records can’t be recovered. Your Apple Calendar events stay.</p></details><details><summary>I want to turn off usage stats</summary><p>Turn off Send usage stats in the app’s Settings › Usage stats. It stops right away.</p></details><details><summary>Can I move to a new iPhone?</summary><p>If you move with an iPhone backup, your history comes along. Your home location isn’t in the backup, so set it again on the new iPhone.</p></details>
+<h2>Contact</h2>
+<p>Email <a href="mailto:wehahee@gmail.com">wehahee@gmail.com</a>. Include your app version and iOS version so we can find the problem faster. You don’t need to send your home address or health information.</p>
+
+</main>
+<footer>Contact · <a href="mailto:wehahee@gmail.com">wehahee@gmail.com</a><div class="langs"><a href="../" lang="ko" hreflang="ko">한국어</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div></footer>
+</div></body></html>
